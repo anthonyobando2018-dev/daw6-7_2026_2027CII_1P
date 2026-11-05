@@ -29,12 +29,16 @@ body {
     font-size: 2rem;
 }
 
-.contenedor{
-    width:120rem;
-    margin-top: 0rem;
-    margin-left: auto;
-    margin-right: auto;
-    margin-bottom: 0rem;
+.contenedor {
+    width: 100%;
+    max-width: 120rem;
+    margin: 0 auto;
+
+    /*
+    max-width: 120rem; establece que el contenedor pude medir como maximo 120rem, si la pantalla es mas grande que eso, el contenedor no se estira mas alla de ese tamaño
+    width: 100% 0 auto; permite que ocupe el ancho disponible en pantallas mas pequeñas, y el 0 auto permite que se centre horizontalmente en la pantalla
+    margin: 0 auto; es una forma de centrar un elemento horizontalmente en la pantalla, estableciendo el margen superior e inferior en 0 y el margen izquierdo y derecho en automático. Esto hace que el elemento se centre horizontalmente en su contenedor padre.
+    */
 
     /*margin: 0 auto 0 auto;*/
     /*margin: 0 auto;*/
@@ -44,13 +48,43 @@ body {
     background-color: var(--secundario);
 }
 .navegacion-principal {
-    padding: 1rem;/*es como un espacio entre el contenido y margen*/
+    display: flex;
+    flex-direction: column;/*por defecto es rwow*/
+    align-items: center;/*espacio entre los elementos*/
+    /*align-items: center;  el justify de los clumms*/
 }
+@media (min-width: 480px){
+
+}
+@media (min-width: 768px){
+    .navegacion-principal {
+        flex-direction: row;
+        justify-content: space-around;/*espacio entre los elementos*/
+    }
+}
+@media (min-width: 1140px){
+
+}
+@media (min-width: 1400px){
+
+}
+
 .navegacion-principal a {
+    display: block;
+    text-align: center;
     /*display: inline;*/
     color: var(--blanco);
     text-decoration: none;
+    padding: 1rem;
+    font-size: 2rem;
+    font-weight: bold;
     /*text-decoration se utiliza 
     para quitar el subrayado a los enlaces*/
 }
+.navegacion-principal a:hover {
+    background-color: var(--primario);
+    color: var(--oscuro);
+}
+
+
 
