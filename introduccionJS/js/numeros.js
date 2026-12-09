@@ -1,11 +1,21 @@
+//Numeros
+
 const nombre = "Joel";
-const numero = 200;
+const numero1 = 100;
+const numero2 = 200.2;
+const numero3 = -200;
+const numero4 = 0.10232;
+const numero5 = 50;
+//En javascript todos son numeros ya sea con o sin decimales
 
+console.log(numero1)
+console.log(numero2);
 console.log(nombre);
-console.log(numero);
 
-let resultado;
-resultado = Math.PI;
-resultado = Math.round(2.2);
-resultado = Math.random();//valor aleatorio entre 0 y 1
-console.log(resultado);
+
+//operaciones basicas
+console.log(numero1+numero5);
+console.log(numero1-numero5);
+console.log(numero1*numero5);
+console.log(numero1/numero5);
+console.log(numero1%numero5);
