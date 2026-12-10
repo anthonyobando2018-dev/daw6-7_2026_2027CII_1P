@@ -9,6 +9,7 @@
     <title>DAW six-seven</title>
     <!-- Titulo de la pagina -->
     <link rel="preload" href="css/normalize.css" as="style" />
+    <link rel="stylesheet" href="css/normalize.css" />
     <link rel="preload" href="css/styles.css" as="style" />
     <link rel="stylesheet" href="css/styles.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -25,7 +26,7 @@
     </header>
     <div class="nav-bg">
       <nav class="navegacion-principal contenedor">
-        <a href="index.html">Inicio</a>
+        <a href="index.html" class="prueba">Inicio</a>
         <a href="unidades.html">Unidades</a>
         <a href="#">Calificaciones</a
         ><!-- Simular enlaces-->
@@ -34,7 +35,7 @@
 
     <section class="hero">
       <div class="contenido-hero">
-        <h2 class="titulo">
+        <h2 id="encabezado" class="titulo">
           Desarrollo de aplicaciones Web<span>Freelancer</span>
         </h2>
         <p>
@@ -176,6 +177,7 @@
               <div class="campo">
                 <label>Nombre</label>
                 <input
+                  id="nombre"
                   class="input-text"
                   type="text"
                   placeholder="Escriba su nombre"
@@ -184,6 +186,7 @@
               <div class="campo">
                 <label>Correo </label>
                 <input
+                  id="email"
                   class="input-text"
                   type="email"
                   placeholder="Escriba su correo electronico"
@@ -192,6 +195,7 @@
               <div class="campo">
                 <label>Telefono</label>
                 <input
+                  id="telefono"
                   class="input-text"
                   type="tel"
                   placeholder="Escriba su telefono"
@@ -200,6 +204,7 @@
               <div class="campo">
                 <label>Mensaje</label>
                 <textarea
+                  id="mensaje"
                   class="input-text"
                   placeholder="Escriba su mensaje"
                 ></textarea>
@@ -212,8 +217,9 @@
         </form>
       </section>
     </main>
-    <foote class="footer">
+    <footer class="footer">
       <p>Todos los derechos reservados &copy; Anthony Obando Pilco</p>
     </footer>
+    <script src="js/scripts.js"></script>
   </body>
 </html>

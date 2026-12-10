@@ -265,3 +265,21 @@ h1,h2,h3{
     scroll-snap-align: center;
     scroll-snap-stop: always;
 }
+
+.error{
+    background-color: red;
+    text-align: center;
+    padding: 2rem;
+    font-weight: bold;
+    color: white;
+    border-radius: 1rem;
+}
+
+.correcto{
+    background-color: green;
+    text-align: center;
+    padding: 2rem;
+    font-weight: bold;
+    color: white;
+    border-radius: 1rem;
+}
